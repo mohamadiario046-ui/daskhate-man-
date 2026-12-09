@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mohamadiario046-ui.github.io/daskhate-man-/sitemap.xml
